@@ -20,4 +20,6 @@ This corresponds to the Highcharts' [tooltip](http://api.highcharts.com/highchar
       split: true
     }
 
+We aim to pass all configuration options using the same name, so we use [Highcharts' documentation](http://api.highcharts.com/highcharts) to figure out how to achieve the same with React JSX Highcharts.
+
 
