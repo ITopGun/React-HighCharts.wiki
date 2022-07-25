@@ -4,7 +4,7 @@ The intention of this library is to provide a very thin abstraction of Highchart
 
 In the vast majority of cases, the name of the configuration option, and the name of the component prop are the same.
 
-### Example
+#### Example
 
     <Tooltip /> component
 
@@ -21,5 +21,11 @@ This corresponds to the Highcharts' [tooltip](http://api.highcharts.com/highchar
     }
 
 We aim to pass all configuration options using the same name, so we use [Highcharts' documentation](http://api.highcharts.com/highcharts) to figure out how to achieve the same with React JSX Highcharts.
+
+### Note:
+There are two exceptions to the above;
+
+#### Exception 1
+Where Highcharts events are concerned - instead of passing events as an object, we use the React convention onEventName.
 
 
