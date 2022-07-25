@@ -28,4 +28,10 @@ There are two exceptions to the above;
 #### Exception 1
 Where Highcharts events are concerned - instead of passing events as an object, we use the React convention onEventName.
 
-
+#### Example
+    series: [{
+      type: 'spline',
+      id: 'my-series',
+      data: myData,
+      events: { hide: this.handleHide, show: this.handleShow }
+    }]
