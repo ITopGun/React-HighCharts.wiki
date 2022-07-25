@@ -35,3 +35,13 @@ Where Highcharts events are concerned - instead of passing events as an object, 
       data: myData,
       events: { hide: this.handleHide, show: this.handleShow }
     }]
+
+#### Exception 2
+text configuration options are passed as a React child
+
+#### Example
+    <Title>Some Text Here</Title>
+This would correspond to the Highcharts configuration
+    title: {
+      text: 'Some Text Here'
+    }
