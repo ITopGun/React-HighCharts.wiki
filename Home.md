@@ -42,6 +42,7 @@ text configuration options are passed as a React child
 #### Example
     <Title>Some Text Here</Title>
 This would correspond to the Highcharts configuration
+
     title: {
       text: 'Some Text Here'
     }
