@@ -5,10 +5,19 @@ The intention of this library is to provide a very thin abstraction of Highchart
 In the vast majority of cases, the name of the configuration option, and the name of the component prop are the same.
 
 [Example](https://github.com/ITopGun/React-HighCharts/wiki#example)
-[[https://github.com/ITopGun/React-HighCharts/wiki#example|example]]
 
     <Tooltip /> component
 
     <Tooltip padding={10} hideDelay={250} shape="square" split />
+
+This corresponds to the Highcharts' [tooltip](http://api.highcharts.com/highcharts/tooltip) configuration of
+
+    tooltip: {
+      enabled: true, // This is assumed when component is mounted
+      padding: 10,
+      hideDelay: 250,
+      shape: 'square',
+      split: true
+    }
 
 
